@@ -78,7 +78,7 @@ items:
         - "STADS was a great opportunity to gain valuable experience beyond my university studies. I learned how to code through the Python course, applied those skills at hackathons, and had the chance to connect with leading companies as part of the Corporate Relations team. Looking back, these experiences helped shape my professional journey and provided a valuable foundation for starting my career as a Consultant."
   - name: "Dr. Khadija Larabi"
     image: "/images/testimonials/khadija-larabi.webp"
-    linkedin: ""
+    linkedin: "https://www.linkedin.com/in/dr-khadija-larabi-874b3b2ab/"
     role:
       de: "Ressortleiterin Marketing 2018–2019 · Mitglied bis 2021"
       en: "Head of Marketing 2018–2019 · Member until 2021"

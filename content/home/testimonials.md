@@ -4,7 +4,7 @@ title: "Still not convinced?"
 subtitle: "Hear real success stories from our members:"
 items:
   - name: "Simon Schumacher"
-    image: ""
+    image: "/images/testimonials/simon-schumacher.webp"
     linkedin: "https://www.linkedin.com/in/simon-schumacher-34a905253/"
     role:
       de: "Vorstand 2023/24 · M.Sc. Wirtschaftsinformatik · Werkstudent bei PwC"
@@ -55,7 +55,7 @@ items:
         - "Former STADS members have settled on every continent, in every industry, in small start-ups, large companies or research institutes. The time we spent together at STADS always remains a fond memory."
         - "I joined STADS in my first Bachelor's semester, and I'm still happy today about what we were able to achieve together."
   - name: "Elise Wolf"
-    image: "/images/testimonials/placeholder-female.webp"
+    image: "/images/testimonials/elise-wolf.webp"
     linkedin: "https://www.linkedin.com/in/elise-wolf/"
     role:
       de: "Vorstand 2023/24 · M.Sc. Mathematik und M.Sc. Data Science · derzeit Auslandssemester an der UC Berkeley · Research Assistant am Fraunhofer IESE"
@@ -76,4 +76,15 @@ items:
         - "STADS war eine tolle Gelegenheit, neben dem Studium wertvolle Erfahrungen zu sammeln. Im Python-Kurs habe ich programmieren gelernt, dieses Wissen bei Hackathons angewendet und als Teil des Corporate-Relations-Teams die Chance gehabt, führende Unternehmen kennenzulernen. Rückblickend haben mich diese Erfahrungen beruflich geprägt und waren eine wertvolle Grundlage für meinen Start als Consultant."
       en:
         - "STADS was a great opportunity to gain valuable experience beyond my university studies. I learned how to code through the Python course, applied those skills at hackathons, and had the chance to connect with leading companies as part of the Corporate Relations team. Looking back, these experiences helped shape my professional journey and provided a valuable foundation for starting my career as a Consultant."
+  - name: "Dr. Khadija Larabi"
+    image: "/images/testimonials/khadija-larabi.webp"
+    linkedin: ""
+    role:
+      de: "Ressortleiterin Marketing 2018–2019 · Mitglied bis 2021"
+      en: "Head of Marketing 2018–2019 · Member until 2021"
+    quote:
+      de:
+        - "Während meines Masters in Wirtschaftsmathematik war STADS für mich die perfekte Ergänzung zur Theorie an der Uni: Hier habe ich erlebt, wie Mathematik in echten Projekten wirkt, sei es bei der Analyse und Verbesserung von Prognosen der Deutschen Bahn oder beim Hackathon mit dem SWR. Als Ressortleiterin Marketing durfte ich außerdem kreativ werden und Flyer und Visitenkarten für den Verein gestalten. Am meisten mitgenommen habe ich aber die Begegnungen mit Studierenden aus verschiedenen Jahrgängen und das Gefühl, dass sich Theorie und Praxis gegenseitig bereichern."
+      en:
+        - "During my Master's in Business Mathematics, STADS was the perfect complement to the theory at university: here I experienced how mathematics works in real projects, whether in analysing and improving forecasts for Deutsche Bahn or at the hackathon with SWR. As Head of Marketing, I also got to be creative and design flyers and business cards for the association. But what I took away most were the encounters with students from different years and the feeling that theory and practice enrich each other."
 ---
